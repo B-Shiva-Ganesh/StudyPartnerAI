@@ -1,0 +1,18 @@
+services:
+  studypartner:
+    build: .
+    ports:
+      - "${PORT:-3000}:3000"
+    environment:
+      NODE_ENV: production
+      PORT: 3000
+      DATA_DIR: /app/data
+      GEMINI_API_KEY: ${GEMINI_API_KEY:?Set GEMINI_API_KEY in the environment or ignored .env file}
+      GEMINI_MODEL: ${GEMINI_MODEL:-gemini-helium}
+      CORS_ORIGIN: ${CORS_ORIGIN:-http://localhost:3000}
+      MAX_UPLOAD_MB: ${MAX_UPLOAD_MB:-30}
+    volumes:
+      - studypartner-data:/app/data
+    restart: unless-stopped
+volumes:
+  studypartner-data:
