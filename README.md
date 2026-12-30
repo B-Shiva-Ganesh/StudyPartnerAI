@@ -1,4 +1,4 @@
-📚 Study Partner AI
+##📚 Study Partner AI
 
 Your Personal AI-Powered Learning Companion
 
@@ -14,7 +14,7 @@ Whether you're preparing for university examinations, understanding complex conc
 
 ---
 
-🌟 What Makes Study Partner AI Different?
+#🌟 What Makes Study Partner AI Different?
 
 Traditional study workflows often leave students managing multiple disconnected resources.
 
@@ -24,9 +24,9 @@ The goal is simple: turn passive study material into active learning.
 
 ---
 
-🚀 Core Features
+##🚀 Core Features
 
-📂 1. Intelligent Study Material Processing
+#📂 1. Intelligent Study Material Processing
 
 Bring your study resources into one centralized workspace.
 
@@ -47,7 +47,7 @@ What students can do:
 - Build a reusable collection of study materials.
 - Access previously uploaded documents and their associated analysis.
 
-🧠 2. AI-Powered Document Understanding
+#🧠 2. AI-Powered Document Understanding
 
 Turn lengthy academic materials into structured, easier-to-understand information.
 
@@ -61,7 +61,7 @@ Study Partner AI analyzes uploaded learning resources and generates educational 
 
 Rather than simply summarizing an entire document, the objective is to help students understand its structure and identify what deserves their attention.
 
-💬 3. AI Tutor — Learn Through Conversation
+#💬 3. AI Tutor — Learn Through Conversation
 
 Every student learns differently. Sometimes reading an explanation isn't enough.
 
@@ -80,7 +80,7 @@ The tutor uses available document context to make responses more relevant to the
 
 Think of it as having a study companion available whenever you need help understanding something.
 
-🗂️ 4. AI-Generated Study Resources
+#🗂️ 4. AI-Generated Study Resources
 
 Transform learning material into additional revision resources.
 
@@ -95,7 +95,7 @@ The toolkit supports:
 
 The aim is to reduce the time spent manually preparing revision materials and give students more ways to interact with what they learn.
 
-🃏 5. Flashcards & Active Revision
+#🃏 5. Flashcards & Active Revision
 
 Move beyond repeatedly reading the same notes.
 
@@ -103,7 +103,7 @@ Study Partner AI supports flashcard-based learning resources to help students re
 
 Students can use generated study resources for more focused revision and maintain their learning materials within the same workspace.
 
-📊 6. Learning Progress & Resource Management
+#📊 6. Learning Progress & Resource Management
 
 Keep study materials and learning resources organized.
 
@@ -120,7 +120,7 @@ This creates a centralized study environment where students can return to their 
 
 ---
 
-🔄 How Study Partner AI Works
+##🔄 How Study Partner AI Works
 
 The platform follows a simple learning workflow:
 
@@ -171,7 +171,7 @@ The platform follows a simple learning workflow:
 
 ---
 
-🎯 Designed for Students
+#🎯 Designed for Students
 
 Study Partner AI is designed to support different academic learning activities.
 
@@ -185,7 +185,7 @@ Organizing Study Material| Maintain documents and learning resources in one work
 
 ---
 
-🏗️ Technology & Architecture
+#🏗️ Technology & Architecture
 
 Study Partner AI combines a modern web application architecture with AI-powered educational workflows.
 
@@ -237,7 +237,7 @@ Architecture Overview
 
 ---
 
-🛠️ Installation & Setup
+##🛠️ Installation & Setup
 
 Requirements
 
@@ -288,7 +288,7 @@ The Express server serves the production frontend and exposes the application AP
 
 ---
 
-🐳 Docker Deployment
+#🐳 Docker Deployment
 
 Study Partner AI also supports containerized deployment.
 
@@ -302,7 +302,7 @@ The database should be backed up and restored while the application is stopped t
 
 ---
 
-🧪 Development & Verification
+#🧪 Development & Verification
 
 The project includes development checks and automated tests.
 
@@ -330,7 +330,7 @@ Endpoint| Purpose
 
 ---
 
-🔐 Privacy & Security
+#🔐 Privacy & Security
 
 Study Partner AI is designed with server-side AI credential handling and persistent local application storage.
 
@@ -344,7 +344,7 @@ Deployment limitation: The current application does not implement user authentic
 
 ---
 
-⚠️ Current Limitations
+#⚠️ Current Limitations
 
 Study Partner AI is an evolving project. The following capabilities are not yet fully implemented:
 
@@ -361,7 +361,7 @@ These limitations represent opportunities for future development.
 
 ---
 
-🔭 Future Vision
+#🔭 Future Vision
 
 Study Partner AI is envisioned as more than a document summarizer or an AI chatbot.
 
@@ -381,7 +381,7 @@ The broader vision is to make high-quality, interactive AI-assisted learning mor
 
 ---
 
-🤝 Contributing
+#🤝 Contributing
 
 Study Partner AI is an evolving project, and contributions that improve its educational value, technical architecture, and usability are welcome.
 
@@ -391,12 +391,12 @@ Whether you're interested in AI integration, frontend development, backend engin
 
 ---
 
-📜 License
+₹📜 License
 
 See the repository's license file for applicable licensing terms.
 
 ---
 
-Study Partner AI
+#Study Partner AI
 
-Learn smarter. Understand deeper. Achieve more.
+«Learn smarter. Understand deeper. Achieve more.»
