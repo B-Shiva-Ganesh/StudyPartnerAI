@@ -2,7 +2,7 @@
 
 Your Personal AI-Powered Learning Companion
 
-« Don't just read your study material. Understand it, interact with it, and master it. »
+> Don't just read your study material. Understand it, interact with it, and master it.
 
 Study Partner AI is an intelligent learning workspace designed to make studying more interactive, structured, and effective.
 
@@ -399,4 +399,4 @@ See the repository's license file for applicable licensing terms.
 
 # Study Partner AI
 
-« Learn smarter. Understand deeper. Achieve more. »
+> Learn smarter. Understand deeper. Achieve more.
